@@ -1,0 +1,20 @@
+{
+  "name": "his-share-tester",
+  "version": "1.0.0",
+  "description": "Chia sẻ tạm bản dev his-frontend ra Internet qua Cloudflare Tunnel để tester truy cập.",
+  "bin": {
+    "his-share-tester": "bin/his-share-tester.js",
+    "his-stop-share-tester": "bin/his-stop-share-tester.js"
+  },
+  "files": [
+    "bin",
+    "lib",
+    "config.yml"
+  ],
+  "engines": {
+    "node": ">=14"
+  },
+  "dependencies": {
+    "http-proxy": "^1.18.1"
+  }
+}
