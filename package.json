@@ -1,6 +1,6 @@
 {
   "name": "his-share-tunnel",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Chia sẻ tạm bản dev his-frontend ra Internet qua Cloudflare Tunnel để tester truy cập.",
   "repository": {
     "type": "git",
