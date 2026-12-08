@@ -1,7 +1,17 @@
 {
-  "name": "his-share-tester",
+  "name": "his-share-tunnel",
   "version": "1.0.0",
   "description": "Chia sẻ tạm bản dev his-frontend ra Internet qua Cloudflare Tunnel để tester truy cập.",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/hoatepdev/cloudeflare-tunnel.git"
+  },
+  "keywords": [
+    "cloudflare",
+    "tunnel",
+    "share",
+    "dev-server"
+  ],
   "bin": {
     "his-share-tester": "bin/his-share-tester.js",
     "his-stop-share-tester": "bin/his-stop-share-tester.js"

@@ -20,7 +20,7 @@ thường đổi mỗi lần bật lại.
 ## Cài đặt
 
 ```sh
-npm install -g git+ssh://git@gitlab.isofh.com.vn/hoant2.isofh/his-cloudeflare-tunnel.git
+npm install -g his-share-tunnel
 ```
 
 ## Dùng
